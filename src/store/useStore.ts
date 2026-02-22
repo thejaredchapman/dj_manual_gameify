@@ -94,6 +94,15 @@ export const useProgressStore = create<ProgressState>()(
           if (newCompleted.includes(6)) {
             get().unlockAchievement('smooth-operator');
           }
+          if (newCompleted.includes(8)) {
+            get().unlockAchievement('fx-wizard');
+          }
+          if (newCompleted.includes(7) && newCompleted.includes(8) && newCompleted.includes(9)) {
+            get().unlockAchievement('creative-dj');
+          }
+          if (newCompleted.length >= 6) {
+            get().unlockAchievement('halfway-there');
+          }
           if (newCompleted.length === 12) {
             get().unlockAchievement('dj-legend');
           }

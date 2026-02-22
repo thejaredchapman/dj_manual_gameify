@@ -146,6 +146,90 @@ Effects can transform a simple transition into something spectacular!`,
         image: 'fx-section.jpg',
         highlightParts: ['fx-section'],
         tips: ['Start with Echo and Reverb - they\'re the most forgiving', 'Less is more - subtle effects often sound better than heavy ones']
+      },
+      {
+        title: 'Smart CFX (Color FX)',
+        content: `The DDJ-FLX4 features **Smart CFX** - a powerful one-knob effect system unique to this controller!
+
+**How Smart CFX works:**
+- One knob per channel controls a sophisticated effect chain
+- Turn **left** from center: Applies one effect (e.g., Dub Echo)
+- Turn **right** from center: Applies a different effect (e.g., Noise)
+- **Center position**: Effect off (dry signal)
+
+**Available Smart CFX presets:**
+- Dub Echo / Noise
+- Pitch / Vinyl Brake
+- Sweep / Filter
+
+Smart CFX makes it easy to add professional-sounding effects without complex setup!`,
+        image: 'mixer-section.jpg',
+        highlightParts: ['mixer-section'],
+        tips: ['Smart CFX is located above the channel faders', 'Experiment with each direction to learn the different effects']
+      },
+      {
+        title: 'MERGE FX',
+        content: `**MERGE FX** is a flagship feature of the DDJ-FLX4 that creates instant, professional transitions!
+
+**What MERGE FX does:**
+- Combines multiple effects into one button press
+- Creates dramatic build-ups and transitions automatically
+- Syncs perfectly with the beat
+
+**How to use:**
+1. Press the **MERGE FX** button
+2. The outgoing track gets dramatic effects applied
+3. Release at the right moment - the new track drops in!
+
+**MERGE FX presets include:**
+- **Cool**: Smooth, echo-based wind-down
+- **Break**: Stutter-style breakdown effect
+- **Thump**: Bass-heavy build and drop
+
+This is perfect for beginners who want pro-sounding transitions!`,
+        tips: ['MERGE FX is great for genre transitions', 'Practice the timing of the release for maximum impact', 'You can customize MERGE FX presets in rekordbox settings']
+      },
+      {
+        title: 'Deck 3 & 4 Access',
+        content: `Your DDJ-FLX4 can control **four decks**, not just two!
+
+**How to access Deck 3 & 4:**
+- Hold the **SHIFT** button and press the **Deck Select** button
+- Deck 1 switches to Deck 3, Deck 2 switches to Deck 4
+- The software display updates to show the active deck
+
+**Why use 4 decks?**
+- Layer samples or acapellas on Decks 3/4
+- Prepare your next-next track in advance
+- Create mashups with multiple tracks
+- Use one deck as a dedicated sampler
+
+The physical controls remain the same - only the deck assignment changes.`,
+        tips: ['Start with 2 decks and graduate to 4 when comfortable', 'Color coding in rekordbox helps track which deck is active']
+      },
+      {
+        title: 'Connections & Power',
+        content: `The DDJ-FLX4 is designed for maximum portability and flexibility!
+
+**USB Bus Power:**
+- No separate power adapter needed
+- Powers directly from your laptop via USB
+- Just one cable for audio, MIDI, and power!
+
+**Bluetooth Input:**
+- Built-in Bluetooth receiver for audio input
+- Connect a phone to play tracks through the controller
+- Great for backing tracks or requests from friends
+
+**Outputs:**
+- **Master out**: RCA outputs for speakers
+- **Headphone out**: 3.5mm and 6.35mm (1/4") jacks
+- **PC Master Out**: Route master audio back to your computer for recording/streaming
+
+**USB Connection:**
+- USB-B port connects to your computer
+- Works with USB-C adapters for newer laptops`,
+        tips: ['Use the included USB cable for best reliability', 'Bluetooth has slight latency - not ideal for beatmatching but great for casual playback', 'The dual headphone jacks mean you don\'t need an adapter']
       }
     ],
     quiz: [
@@ -166,6 +250,18 @@ Effects can transform a simple transition into something spectacular!`,
         options: ['HI', 'MID', 'LOW', 'TRIM'],
         correctAnswer: 2,
         explanation: 'The LOW EQ knob controls bass frequencies like kick drums and basslines.'
+      },
+      {
+        question: 'What does MERGE FX do on the DDJ-FLX4?',
+        options: ['Adjusts EQ on both channels', 'Creates instant professional transitions with combined effects', 'Merges two tracks into one file', 'Controls the headphone volume'],
+        correctAnswer: 1,
+        explanation: 'MERGE FX combines multiple effects into one button press to create dramatic, professional-sounding transitions automatically synced to the beat.'
+      },
+      {
+        question: 'How does the DDJ-FLX4 receive power?',
+        options: ['Batteries only', 'Separate power adapter', 'USB bus power from your laptop', 'Wireless charging'],
+        correctAnswer: 2,
+        explanation: 'The DDJ-FLX4 is USB bus powered, meaning it draws power directly from your laptop through the USB cable - no separate power adapter needed!'
       }
     ]
   },
@@ -177,6 +273,28 @@ Effects can transform a simple transition into something spectacular!`,
     xp: 100,
     steps: [
       {
+        title: 'Choosing Your DJ Software',
+        content: `The DDJ-FLX4 works with **multiple DJ software** options:
+
+**rekordbox (recommended for beginners):**
+- Free with DDJ-FLX4 (Hardware Unlock)
+- Full-featured professional DJ software
+- Built by Pioneer DJ specifically for their hardware
+
+**Serato DJ Lite:**
+- Also unlocked free with the DDJ-FLX4
+- Popular in hip-hop and scratch DJ communities
+- Simpler interface, great for beginners
+
+**Other compatible software:**
+- **djay by Algoriddim** - works with Spotify/Apple Music streaming
+- **Virtual DJ** - extensive feature set with free tier
+- **Mixxx** - free, open-source (great for Linux)
+
+This course focuses on rekordbox, but the DJ concepts apply to all software!`,
+        tips: ['Try both rekordbox and Serato to see which you prefer', 'The DDJ-FLX4 unlocks paid features in both rekordbox and Serato for free']
+      },
+      {
         title: 'Preparing Your Music Library',
         content: `Before you can mix, you need music! Let's learn how to get tracks into rekordbox and onto your decks.
 
@@ -186,8 +304,15 @@ In rekordbox, you can:
 - Use File > Import > Music Files
 - Import from iTunes/Apple Music
 
-rekordbox will analyze your tracks for BPM, key, and waveform data.`,
-        tips: ['Let rekordbox fully analyze new tracks before playing them', 'Keep your music organized in playlists by genre, energy, or event']
+rekordbox will analyze your tracks for BPM, key, and waveform data.
+
+**Supported audio formats:**
+- MP3 (most common)
+- AAC/M4A
+- WAV (highest quality, larger files)
+- FLAC (lossless compression)
+- AIFF`,
+        tips: ['Let rekordbox fully analyze new tracks before playing them', 'Keep your music organized in playlists by genre, energy, or event', '320kbps MP3 or lossless formats sound best on club systems']
       },
       {
         title: 'Navigating with the Browser',
@@ -282,6 +407,25 @@ Use this info to make smart mixing decisions!`,
         tips: ['BPM difference of 3-4 is usually easy to mix', 'Compatible keys make mixes sound more musical']
       },
       {
+        title: 'Using Bluetooth Input',
+        content: `The DDJ-FLX4 has a built-in **Bluetooth receiver** for audio input!
+
+**How to connect:**
+1. Press and hold the **Bluetooth button** on the back of the controller
+2. The Bluetooth LED will flash
+3. Find "DDJ-FLX4" in your phone's Bluetooth settings
+4. Pair and connect!
+
+**What you can do:**
+- Play music from your phone through the controller's speakers
+- Mix phone audio with your DJ tracks
+- Take song requests directly from a phone
+- Use streaming services like Spotify for casual listening
+
+**Important:** Bluetooth audio has slight latency (~200ms), so it's not ideal for live beatmatching. Use it for background music or casual mixing.`,
+        tips: ['Bluetooth is great for house parties where friends want to play songs', 'The Bluetooth volume is controlled separately from your deck volumes']
+      },
+      {
         title: 'Practice: Load and Preview',
         content: `Time to practice! Try this exercise:
 
@@ -308,6 +452,12 @@ In the next lessons, we'll learn to play and control these tracks.`,
         options: ['Volume levels', 'Frequency content (bass, mids, highs)', 'Effect status', 'Track popularity'],
         correctAnswer: 1,
         explanation: 'Waveform colors show frequency content: blue for bass, green/yellow for mids, and red/orange for highs.'
+      },
+      {
+        question: 'Which DJ software options are unlocked for free with the DDJ-FLX4?',
+        options: ['Only rekordbox', 'rekordbox and Serato DJ Lite', 'Only Serato DJ Pro', 'Traktor Pro'],
+        correctAnswer: 1,
+        explanation: 'The DDJ-FLX4 provides free hardware unlock for both rekordbox and Serato DJ Lite, giving you two professional DJ software options at no extra cost.'
       }
     ]
   },
@@ -461,6 +611,12 @@ While purists prefer manual beatmatching, SYNC is perfectly valid - many pro DJs
         options: ['They do the same thing', 'Tempo fader is permanent, pitch bend is temporary', 'Pitch bend is permanent, tempo fader is temporary', 'Tempo fader changes key, pitch bend changes BPM'],
         correctAnswer: 1,
         explanation: 'The tempo fader makes a lasting change to the track speed, while pitch bending with the jog wheel is temporary - the speed returns to normal when you release.'
+      },
+      {
+        question: 'What BPM range is typical for House music?',
+        options: ['85-115 BPM', '120-130 BPM', '160-180 BPM', '70-85 BPM'],
+        correctAnswer: 1,
+        explanation: 'House music typically ranges from 120-130 BPM. Knowing BPM ranges for different genres helps you select compatible tracks for mixing.'
       }
     ]
   },
@@ -541,6 +697,31 @@ You can change the curve in rekordbox settings!`,
         tips: ['For smooth transitions, move the crossfader slowly', 'You can mix without the crossfader using just channel faders']
       },
       {
+        title: 'Smart Fader (FLX4 Exclusive)',
+        content: `The DDJ-FLX4 introduces **Smart Fader** - an intelligent crossfader feature!
+
+**What Smart Fader does:**
+- Automatically applies effects as you move the crossfader
+- Creates smooth, professional transitions with just fader movement
+- No need to manually trigger effects during transitions
+
+**How it works:**
+1. Enable Smart Fader in rekordbox settings
+2. Move the crossfader from one side to the other
+3. Effects are automatically applied to the outgoing track
+4. The incoming track fades in cleanly
+
+**Smart Fader effects include:**
+- Echo trails on the outgoing track
+- Filter sweeps during the transition
+- Volume ducking and EQ adjustments
+
+This is a game-changer for beginners who want pro-sounding transitions without juggling multiple controls!`,
+        image: 'mixer-section.jpg',
+        highlightParts: ['mixer-section'],
+        tips: ['Smart Fader doesn\'t replace learning manual transitions - it\'s a tool to help you sound great while learning', 'You can customize which effects Smart Fader applies in rekordbox']
+      },
+      {
         title: 'EQ Basics: The Low Knob',
         content: `The **LOW** EQ controls bass frequencies (kick drums, basslines):
 
@@ -614,6 +795,12 @@ If one is louder, adjust its TRIM until they match. This is called **gain stagin
         options: ['To make tracks louder', 'To prevent two basslines playing together and sounding muddy', 'To add effects', 'Bass sounds bad'],
         correctAnswer: 1,
         explanation: 'Cutting bass on one track prevents two basslines from clashing and creating a muddy sound. This is called "bass swapping" and is fundamental to clean mixes.'
+      },
+      {
+        question: 'What does the DDJ-FLX4\'s Smart Fader feature do?',
+        options: ['Automatically adjusts volume', 'Applies effects automatically during crossfader transitions', 'Syncs the BPM of both tracks', 'Records your mix'],
+        correctAnswer: 1,
+        explanation: 'Smart Fader automatically applies professional effects (like echo trails and filter sweeps) as you move the crossfader, making transitions sound polished with minimal effort.'
       }
     ]
   },
@@ -1010,6 +1197,12 @@ Focus on smooth, gradual knob movements!`,
         options: ['LOW (bass)', 'MID', 'HI (highs)', 'All at once'],
         correctAnswer: 2,
         explanation: 'Typically HI frequencies are swapped first because they\'re less noticeable than bass. This lets the incoming track blend in subtly before the bass swap.'
+      },
+      {
+        question: 'How can you simulate a high-pass filter using EQ knobs?',
+        options: ['Boost all EQ knobs', 'Cut LOW, then MID - leaving only HI', 'Turn all knobs to center', 'Only adjust the HI knob'],
+        correctAnswer: 1,
+        explanation: 'By cutting the LOW first, then the MID, you progressively remove lower frequencies leaving only the highs - simulating a high-pass filter sweep using just your EQ knobs.'
       }
     ]
   },
@@ -1103,6 +1296,73 @@ Effects add excitement and creativity to your mixes!`,
         tips: ['Watch pro DJs to see their timing', 'Practice timing effects to the music structure']
       },
       {
+        title: 'Smart CFX Deep Dive',
+        content: `Let's explore the DDJ-FLX4's **Smart CFX** in detail for creative effects!
+
+**How Smart CFX differs from Beat FX:**
+- Beat FX: Select effect → adjust depth → toggle on/off
+- Smart CFX: One knob controls everything - just turn it!
+
+**Smart CFX is per-channel:**
+- Each channel has its own Smart CFX knob
+- Apply different effects to each deck simultaneously
+- Great for layered effect textures
+
+**Practical uses during a set:**
+1. **Transitions**: Slowly turn Smart CFX on the outgoing track for a filtered exit
+2. **Builds**: Use the Noise effect to build energy before a drop
+3. **Breakdowns**: Apply subtle Dub Echo during calm sections
+4. **Live remixing**: Combine Smart CFX with EQ cuts for unique sounds
+
+**Tip:** Smart CFX and Beat FX can be used simultaneously for complex effect chains!`,
+        tips: ['Smart CFX is the quickest way to add effects live', 'Return the knob to center to instantly kill the effect']
+      },
+      {
+        title: 'MERGE FX in Practice',
+        content: `Let's practice using **MERGE FX** for transitions!
+
+**Step-by-step MERGE FX transition:**
+1. Have Track A playing and Track B cued up and beatmatched
+2. Select your preferred MERGE FX preset
+3. When you're ready to transition, press the **MERGE FX button**
+4. The effect builds on Track A
+5. At the peak moment, **release** the button
+6. Track B starts playing - the transition is complete!
+
+**Customizing MERGE FX:**
+- Open rekordbox Preferences > Controller > MERGE FX
+- Choose which effects are in the chain
+- Adjust the intensity and duration
+- Save custom presets for different genres
+
+**When to use MERGE FX vs manual transitions:**
+- MERGE FX: Quick genre changes, party sets, energy shifts
+- Manual: Subtle blends, long mixes, technical sets`,
+        tips: ['Practice the timing of the release - it makes or breaks the transition', 'MERGE FX works great combined with hot cues for dramatic drops']
+      },
+      {
+        title: 'Jog Cutter',
+        content: `The **Jog Cutter** feature turns your jog wheel into a scratch performance tool!
+
+**What Jog Cutter does:**
+- Creates scratch-like effects by moving the jog wheel
+- Automatically cuts the audio in rhythm
+- No turntablist skills required!
+
+**How to use:**
+1. Enable Jog Cutter mode (check rekordbox settings)
+2. Touch and move the jog wheel platter
+3. The controller automatically creates rhythmic cut patterns
+4. Combine with crossfader movements for more expression
+
+**Creative applications:**
+- Add scratch-style fills during transitions
+- Create stutter effects on vocals
+- Add percussive elements to builds
+- Perform "scratches" without years of practice!`,
+        tips: ['Jog Cutter is great for hip-hop and bass music styles', 'Practice with the track paused first to hear the effect clearly']
+      },
+      {
         title: 'Practice: Effect Basics',
         content: `Try these effect exercises:
 
@@ -1119,8 +1379,20 @@ Effects add excitement and creativity to your mixes!`,
 
 **Exercise 3: Transition Effect**
 1. During a transition, add Echo to outgoing track
-2. Let it echo out as new track takes over`,
-        tips: ['Record yourself and listen back critically', 'Develop your own effect style over time']
+2. Let it echo out as new track takes over
+
+**Exercise 4: Smart CFX Practice**
+1. Play a track and slowly turn the Smart CFX knob right
+2. Listen to the effect build
+3. Return to center
+4. Now try turning left - different effect!
+
+**Exercise 5: MERGE FX Transition**
+1. Beatmatch two tracks
+2. Press and hold MERGE FX
+3. Feel the build
+4. Release at a phrase boundary!`,
+        tips: ['Record yourself and listen back critically', 'Develop your own effect style over time', 'Try combining Smart CFX with Beat FX for layered effects']
       }
     ],
     quiz: [
@@ -1129,6 +1401,18 @@ Effects add excitement and creativity to your mixes!`,
         options: ['Constantly throughout the set', 'At phrase endings, buildups, and transitions', 'Only during drops', 'Never - they\'re unprofessional'],
         correctAnswer: 1,
         explanation: 'Effects work best at strategic moments like phrase endings, buildups, and transitions. Using them constantly is fatiguing, and during busy sections (like drops) they can clutter the mix.'
+      },
+      {
+        question: 'What makes Smart CFX different from traditional Beat FX?',
+        options: ['Smart CFX is louder', 'Smart CFX uses one knob to control the entire effect with left/right directions', 'Smart CFX only works on Deck 1', 'There is no difference'],
+        correctAnswer: 1,
+        explanation: 'Smart CFX simplifies effect control to a single knob per channel - turn left for one effect, right for another. Beat FX requires selecting an effect, adjusting depth, and toggling on/off separately.'
+      },
+      {
+        question: 'What does Jog Cutter create?',
+        options: ['Tempo changes', 'Automatic scratch-like rhythmic effects using the jog wheel', 'Loop extensions', 'Key changes'],
+        correctAnswer: 1,
+        explanation: 'Jog Cutter creates automatic scratch-like and rhythmic cut effects when you move the jog wheel, making it easy to add turntablist-style fills without advanced scratch skills.'
       }
     ]
   },
@@ -1265,6 +1549,18 @@ Effects add excitement and creativity to your mixes!`,
         options: ['Making the track quieter', 'Building tension before a drop', 'Fixing beatmatching errors', 'Changing the key'],
         correctAnswer: 1,
         explanation: 'Loop halving (going from 8 to 4 to 2 to 1 beat loops) creates increasing tension as the repeated section gets shorter and more intense, perfect for building up to a drop.'
+      },
+      {
+        question: 'How many hot cues can you set per track on the DDJ-FLX4?',
+        options: ['4', '8', '16', 'Unlimited'],
+        correctAnswer: 1,
+        explanation: 'The DDJ-FLX4 has 8 performance pads, allowing you to set up to 8 hot cues per track. Each pad corresponds to one hot cue point that is saved in your DJ software.'
+      },
+      {
+        question: 'What is a practical use for looping during a live set?',
+        options: ['To make the track louder', 'To extend a section while preparing the next track', 'To change the key of the track', 'To add reverb'],
+        correctAnswer: 1,
+        explanation: 'Looping a section (like an outro or breakdown) gives you extra time to find, load, and beatmatch your next track without the current track ending.'
       }
     ]
   },
@@ -1341,6 +1637,33 @@ These techniques separate good DJs from great ones!`,
         tips: ['Plan your tempo journey in advance', 'Some software can show a "BPM history" to track your progress']
       },
       {
+        title: 'MERGE FX Transitions',
+        content: `**MERGE FX** takes your transitions to the next level with one-button professional effects!
+
+**Advanced MERGE FX techniques:**
+
+**The Genre Switch:**
+1. Use MERGE FX to dramatically end one genre
+2. While effects build, hot cue to the drop of a different genre
+3. Release MERGE FX right on the new track's first beat
+
+**The Fake-Out:**
+1. Trigger MERGE FX as if transitioning
+2. Instead of switching, release back to the SAME track
+3. Great for building suspense on the dance floor!
+
+**Combining with other techniques:**
+- MERGE FX + Hot Cue = Instant drop transitions
+- MERGE FX + Loop = Extended builds
+- MERGE FX + EQ cut = Extra dramatic tension
+
+**Pro tip:** Different MERGE FX presets suit different genres:
+- "Cool" for house and techno
+- "Break" for bass music and dubstep
+- "Thump" for hip-hop and trap`,
+        tips: ['Practice each MERGE FX preset to know their character', 'MERGE FX can rescue you if a manual transition goes wrong']
+      },
+      {
         title: 'Harmonic Mixing',
         content: `**Harmonic Mixing:** Mixing tracks that are in compatible musical keys.
 
@@ -1385,6 +1708,18 @@ rekordbox shows the key of every analyzed track!`,
         options: ['Playing as fast as possible', 'Gradually changing tempo throughout a set to build or reduce energy', 'Using SYNC exclusively', 'Playing at exactly 128 BPM'],
         correctAnswer: 1,
         explanation: 'Tempo riding is the technique of gradually increasing or decreasing the BPM over multiple tracks to build energy or cool down the dance floor naturally without the audience noticing.'
+      },
+      {
+        question: 'In the Camelot wheel system, which keys are compatible with 8A?',
+        options: ['Only 8A', '7A, 8A, 9A, and 8B', 'All keys', '1A through 12A'],
+        correctAnswer: 1,
+        explanation: 'In the Camelot system, compatible keys are the same number (8A), adjacent numbers (7A, 9A), and the same number with the other letter (8B). This gives you four compatible options for harmonic mixing.'
+      },
+      {
+        question: 'What is a "double drop" transition?',
+        options: ['Dropping the volume twice', 'Playing the drops of both tracks simultaneously', 'Using two effects at once', 'Loading two tracks at the same time'],
+        correctAnswer: 1,
+        explanation: 'A double drop is when you align and play the drops of both tracks at the same time for massive combined energy. It requires precise beatmatching and compatible keys.'
       }
     ]
   },
@@ -1491,6 +1826,12 @@ Learn to "read" the waveform to predict what's coming!`,
         options: ['8', '16', '32', '64'],
         correctAnswer: 2,
         explanation: 'Most electronic music uses 32-beat (8-bar) phrases as the fundamental structural unit. Major changes in the music typically happen at these boundaries.'
+      },
+      {
+        question: 'Which section of a typical electronic track is best for starting a transition?',
+        options: ['The drop (maximum energy)', 'The intro or outro (minimal elements)', 'The breakdown only', 'Any random point'],
+        correctAnswer: 1,
+        explanation: 'Intros and outros are designed for mixing - they have minimal elements that won\'t clash with the other track. Breakdowns can also work, but intros/outros are the most natural transition points.'
       }
     ]
   },
@@ -1588,6 +1929,34 @@ Every DJ is constantly improving!`,
         tips: ['The best DJs never stop learning', 'Play music you love - your passion shows']
       },
       {
+        title: 'Recording Your Mix',
+        content: `**Document your progress by recording your sets!**
+
+**Recording in rekordbox:**
+1. Click the **REC** button in the rekordbox interface
+2. Choose your recording quality (WAV for best, MP3 for smaller files)
+3. Press Play and start your mix
+4. Press REC again to stop when finished
+5. Find your recording in rekordbox's Recording panel
+
+**Using PC Master Out (DDJ-FLX4 feature):**
+- The DDJ-FLX4 routes master audio back to your computer via USB
+- Use any recording software (Audacity, OBS, etc.)
+- Great for live streaming to Twitch, YouTube, or Mixcloud
+
+**Why record yourself:**
+- Hear mistakes you didn't notice while mixing
+- Track your improvement over time
+- Share your mixes with friends and online
+- Build a portfolio for potential gigs
+
+**Sharing platforms:**
+- **Mixcloud**: Specifically for DJ mixes (handles licensing)
+- **SoundCloud**: Popular for DJ mixes and original music
+- **YouTube**: Great for video + audio sets`,
+        tips: ['Record every practice session - storage is cheap!', 'Listen back the next day with fresh ears', 'Compare your latest recording to one from a month ago to see your growth']
+      },
+      {
         title: 'Resources & Community',
         content: `**Continue learning:**
 
@@ -1595,16 +1964,31 @@ Every DJ is constantly improving!`,
 - YouTube DJ tutorials
 - DJ forums and communities
 - rekordbox tutorials on Pioneer's site
+- r/Beatmatch on Reddit (beginner-friendly)
+- DJ TechTools articles and tutorials
 
 **Practice ideas:**
 - Themed mixes (genres, eras, moods)
 - Mashups and edits
 - Live streaming practice sessions
+- B2B (back-to-back) with a friend
+- Genre challenges - mix genres you don't usually play
+
+**DDJ-FLX4 specific resources:**
+- Pioneer DJ support page for firmware updates
+- rekordbox community forums
+- FLX4 tutorial videos on Pioneer DJ's YouTube
+
+**Building your DJ career:**
+- Start with house parties and small gatherings
+- Create an online presence with recorded mixes
+- Network with other DJs and promoters
+- Consider open deck nights at local venues
 
 **Remember:** Every legendary DJ started exactly where you are now.
 
 **Now get out there and make people dance!**`,
-        tips: ['Join local DJ communities', 'Consider DJ software courses for more advanced features']
+        tips: ['Join local DJ communities', 'Consider DJ software courses for more advanced features', 'Keep your DDJ-FLX4 firmware updated for the latest features']
       }
     ],
     quiz: [

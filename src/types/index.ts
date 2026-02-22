@@ -53,6 +53,9 @@ export const ACHIEVEMENTS = [
   { id: 'first-steps', name: 'First Steps', description: 'Complete your first lesson', icon: '🎯' },
   { id: 'beat-master', name: 'Beat Master', description: 'Complete beatmatching basics', icon: '🥁' },
   { id: 'smooth-operator', name: 'Smooth Operator', description: 'Complete your first transition', icon: '🎚️' },
+  { id: 'fx-wizard', name: 'FX Wizard', description: 'Complete the Effects & FX lesson', icon: '✨' },
+  { id: 'creative-dj', name: 'Creative DJ', description: 'Complete all Creative Techniques lessons', icon: '🎨' },
+  { id: 'halfway-there', name: 'Halfway There', description: 'Complete 6 lessons', icon: '🏔️' },
   { id: 'dj-legend', name: 'DJ Legend', description: 'Complete all lessons', icon: '👑' },
 ];
 

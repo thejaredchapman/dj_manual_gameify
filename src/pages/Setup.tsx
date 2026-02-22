@@ -43,6 +43,15 @@ export const Setup = () => {
       {
         title: 'Test Your Setup',
         content: 'Load a track to a deck and press play! Make sure sound comes through your speakers or headphones. Adjust the master volume if needed.',
+      },
+      {
+        title: 'Update Firmware',
+        content: 'Check for DDJ-FLX4 firmware updates on Pioneer DJ\'s support page. Firmware updates can add new features and fix bugs. Follow the updater tool instructions carefully.',
+        link: 'https://www.pioneerdj.com/en/support/software/ddj-flx4/'
+      },
+      {
+        title: 'Pair Bluetooth (Optional)',
+        content: 'To use the Bluetooth input, press and hold the Bluetooth button on the back of the DDJ-FLX4 until the LED flashes. Then find "DDJ-FLX4" in your phone\'s Bluetooth settings and connect.',
       }
     ],
     mac: [
@@ -78,6 +87,15 @@ export const Setup = () => {
       {
         title: 'Test Your Setup',
         content: 'Load a track and hit play! If you don\'t hear sound, check that your Mac\'s audio output is set to the DDJ-FLX4 or your speakers.',
+      },
+      {
+        title: 'Update Firmware',
+        content: 'Check for DDJ-FLX4 firmware updates on Pioneer DJ\'s support page. The macOS updater tool will guide you through the process.',
+        link: 'https://www.pioneerdj.com/en/support/software/ddj-flx4/'
+      },
+      {
+        title: 'Pair Bluetooth (Optional)',
+        content: 'Press and hold the Bluetooth button on the back of the DDJ-FLX4 until the LED flashes. Open System Settings > Bluetooth on your Mac and connect to "DDJ-FLX4".',
       }
     ],
     linux: [
